@@ -8,3 +8,4 @@ exclude:
   - vendor
   - scripts
   - _typos.toml
+logo: /assets/icon.png
